@@ -10,13 +10,13 @@ const projects = [
     id: 2,
     name: "Restuarant UI",
     category: "Web Design",
-    img: "./public/images/Screenshot 2026-02-23 155155.png",
+    img: "/images/Screenshot 2026-02-23 155155.png",
   },
   {
     id: 3,
     name: "Enclave Minds Website",
     category: "React App",
-    img: "./public/images/Screenshot 2026-02-23 155704.png",
+    img: "/images/Screenshot 2026-02-23 155704.png",
   },
 ];
 
